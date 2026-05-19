@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <theme>DARK</theme>
+        <encoding>UTF-8</encoding>
+        <protocol>HTTPS</protocol>
+        <documentTitle>SauceLabs Test Report</documentTitle>
+        <reportName>SauceLabs Automation Framework</reportName>
+        <thumbnailForBase64>true</thumbnailForBase64>
+        <timeStampFormat>MMM dd, yyyy HH:mm:ss</timeStampFormat>
+        <js></js>
+        <css>
+            .r-img { width: 100%; }
+            .dashboard-view { font-family: 'Segoe UI', sans-serif; }
+        </css>
+    </configuration>
+</extentreports>
